@@ -17,3 +17,16 @@
 - [[https://www.electronics-tutorials.ws/logic/pull-up-resistor.html][Pull-up Resistors]]
 - Timing
   + [[//www.plantuml.com/plantuml/png/XO_DIlD058Rtvog6V8jF5sAJkAmIgE16K7HZkvicOpeuF-7C19gMtBlpCqrhBRWeftdESzwygOobQ7ifO6xi8DW3M2wvQXyvRP5AiWT2dhbY2oqq4ejKcOuYKzPnPpBXTa4wrVwL3epkLsjLS_DRQ2X-jSYOIjwQAuh37ze8yzlKKUg6kN3PqTe2L3S5f8HiUPzdX1eoJ6ILo6uY7oHyjF4qxhPmQ9gH05hiygE_ZD9m9Fy3KPVkYXDhbRJT1Q-Sl9StSlNf_WkYUzlrzZee6W5y3S8DsMzuqp0rUb2SW_87WAr_p668OnU72dG6suHTfGWqHW3d3HS0bVEZjV0ZUqNTqPPQbhdT8JDFcJF7YfZheSO8q-cJuBRU-BjoUcNSl5kw5Y7n3YgccbwARm00][Timing diagram for glitch in the following circuit:]]\(f=xy+\bar{x}z\) (You should draw out the circuit using two AND gates, an OR gate, and an inverter on $x$. Also make a K-map for this}
+- Single-board computers and development boards
+  + [[https://hackaday.com/2026/11/05/i-think-we-should-see-other-sbcs/][I Think We Should See Other SBCs - Hackaday]]
+  + [[https://makezine.substack.com/p/make-get-on-board][Get on Board - Make:]]
+  + [[https://makezine.com/comparison/boards?make_reviewed=yes][Development Board Comparison - Make:]]
+- FPGA
+  + [[https://hackaday.com/2026/09/24/fpga-for-all-cern-releases-colibri-vhdl-library/][FPGA for All: CERN Releases Colibri VHDL Library - Hackaday]]
+- PCB design
+  + [[https://www.kicad.org/][KiCad]]
+- Radar
+  + [[https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/resources/coffee-can-radar/][Coffee Can Radar - MIT OpenCourseWare]]
+- Technology news
+  + [[https://news.ycombinator.com][Hacker News]]
+  + [[https://slashdot.org/][Slashdot]]
