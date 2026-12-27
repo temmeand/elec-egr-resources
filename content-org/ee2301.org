@@ -25,6 +25,7 @@
   + [[https://hackaday.com/2026/09/24/fpga-for-all-cern-releases-colibri-vhdl-library/][FPGA for All: CERN Releases Colibri VHDL Library - Hackaday]]
 - PCB design
   + [[https://www.kicad.org/][KiCad]]
+  + [[https://hackaday.com/2026/11/26/when-decoupling-capacitors-go-wrong/][When Decoupling Capacitors Go Wrong - Hackaday]]
 - Radar
   + [[https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/resources/coffee-can-radar/][Coffee Can Radar - MIT OpenCourseWare]]
 - Technology news
