@@ -2,6 +2,8 @@
 
 A collection of resources for engineering students and electrical engineers.
 
+[[https://temmeand.github.io/elec-egr-resources/][Browse the published pages]]
+
 ** AI attribution
 
 Assisted-by: LLM GitHub Copilot GPT-6 Luna
